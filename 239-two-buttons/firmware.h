@@ -1,0 +1,16 @@
+//константы прошивки — переехали из device.h
+#pragma once
+
+//имя прошивки прибора — показывает команда info
+#define FIRMWARE_NAME "239_two_buttons"
+
+//версия прошивки — показывает команда info
+#define FIRMWARE_VERSION "1.0.0"
+
+//имя проекта — показывает команда info
+#define FIRMWARE_PROJECT "231-firmware-template"
+
+//адрес репозитория — показывает команда info
+#define FIRMWARE_REPO "https://github.com/KatranAkula/es-student"
+
+
