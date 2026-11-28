@@ -2,7 +2,7 @@
 #pragma once
 
 //имя прошивки прибора — показывает команда info
-#define FIRMWARE_NAME "239_two_buttons"
+#define FIRMWARE_NAME "239-two-buttons"
 
 //версия прошивки — показывает команда info
 #define FIRMWARE_VERSION "1.0.0"
