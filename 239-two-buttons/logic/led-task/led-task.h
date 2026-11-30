@@ -18,6 +18,8 @@ led_state_t led_task_get_state(void);//прототип функции чтен�
 
 void led_task_next_state(void); //прототип перехода в следующее состояние по кругу OFF-ON-BLINK-OFF, через led_task_set_state
 
+void led_task_blink(void); //!!!!долгое нажатие — перевести в «мигает»
+
 void led_task_next_period(void); //следующий период по кругу 250 -> 500 -> 1000 мс
 
 // false — период не принят (нулевой)

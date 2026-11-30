@@ -37,9 +37,10 @@ int main()
     stdio_text_protocol_init(); //инициализация протокола
 
     //было когда одна кнопка button_task_init(led_task_next_state); //нажатие переводит светодиод в следующее состояние 
-    button_task_init(PLATFORM_BUTTON_1, led_task_next_state); //кнопка 1: следующее состояние светодиода
-    button_task_init(PLATFORM_BUTTON_2, led_task_next_period); //кнопка 2: следующий период мигания
-
+    //БЕЗ ДОЛГОГО НАЖАТИЯ: button_task_init(PLATFORM_BUTTON_1, led_task_next_state); //кнопка 1: следующее состояние светодиода
+    button_task_init(PLATFORM_BUTTON_1, led_task_next_state, led_task_blink); //Долгое нажатие: кнопка 1 — короткое: следующее состояние, долгое: мигание
+    //БЕЗ ДОЛГОГО НАЖАТИЯ: button_task_init(PLATFORM_BUTTON_2, led_task_next_period); //кнопка 2: следующий период мигания
+    button_task_init(PLATFORM_BUTTON_2, led_task_next_period, NULL); //Долгое нажатие: кнопка 2 — долгого действия нет
 
     //завести секундомеры (имя + номер)
     profiling_stopwatch_init(STOPWATCH_LOOP,    "loop");

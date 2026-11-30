@@ -55,6 +55,12 @@ void led_task_next_state(void) //следующее состояние по кр
     }
 }
 
+void led_task_blink(void) //!!!!долгое нажатие — в «мигает»
+{
+    led_task_set_state(LED_STATE_BLINK); //переводим в мигание
+}
+
+
 void led_task_next_period(void) //следующий период по кругу 250 -> 500 -> 1000 мс
 {
     switch (period_ms) { //где стоим сейчас

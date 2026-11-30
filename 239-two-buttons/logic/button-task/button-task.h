@@ -9,7 +9,8 @@
 //что вызвать при нажатии кнопки — решает main.c
 typedef void (*button_task_callback_t)(void);
 
-void button_task_init(platform_button_t button, button_task_callback_t on_press); //инициализация, один раз из main на каждую кнопку
+// КАК БЫЛО: void button_task_init(platform_button_t button, button_task_callback_t on_press); //инициализация, один раз из main на каждую кнопку
+void button_task_init(platform_button_t button, button_task_callback_t on_short, button_task_callback_t on_long); //инициализация: on_short — короткое, on_long — долгое (NULL — долгого нет)
 
 void button_task_handle(void); //обработчик, зовёт суперцикл на каждой итерации
 
